@@ -1,0 +1,20 @@
+[project]
+name = "redis-home"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "aysha",email = "aayykuk@mail.ru"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi (>=0.128.7,<0.129.0)",
+    "uvicorn (>=0.40.0,<0.41.0)",
+    "redis (>=7.1.1,<8.0.0)",
+    "sqlalchemy (>=2.0.46,<3.0.0)",
+    "dotenv (>=0.9.9,<0.10.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
